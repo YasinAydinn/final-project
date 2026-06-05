@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    // Derleme hedefi ve modül sistemi
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "lib": ["ES2022"],
+
+    // Kaynak ve çıktı dizinleri
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Tip tanımları
+    "types": ["node"],
+
+    // Ekstra çıktılar
+    "sourceMap": true,
+    "declaration": true,
+
+    // Strict mod (tam açık)
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    // Ek kalite kontrolleri
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // Interop
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

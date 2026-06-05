@@ -1,0 +1,21 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Signal {
+  id        String   @id @default(uuid())
+  symbol    String
+  timeframe String   @default("4h")
+  pattern   String
+  timestamp Int
+  createdAt DateTime @default(now())
+
+  // Aynı mumda (timestamp) aynı coinde (symbol) aynı formasyonun (pattern)
+  // tekrar kaydedilmesini engellemek için bileşik (composite) eşsiz anahtar.
+  @@unique([symbol, timeframe, pattern, timestamp])
+}
